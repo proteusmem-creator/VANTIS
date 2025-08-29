@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VitalMindBody | Holistic Health Supplements</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .split-screen {
+            display: flex;
+            min-height: 100vh;
+        }
+        
+        .split-section {
+            flex: 1;
+        }
+        
+        .split-section {
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 2rem;
+            transition: all 0.3s ease;
+            overflow: hidden;
+            border-right: 1px solid rgba(255,255,255,0.2);
+        }
+        
+        .split-section:last-child {
+            border-right: none;
+        }
+        
+        .split-section:hover {
+            transform: scale(1.02);
+            z-index: 10;
+            box-shadow: 0 0 30px rgba(0,0,0,0.3);
+        }
+        
+        .split-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0,0,0,0.3);
+            z-index: 1;
+        }
+        
+        .split-content {
+            position: relative;
+            z-index: 2;
+            max-width: 500px;
+            text-align: center;
+            color: white;
+        }
+        
+        .physiological {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+        
+        .psychological {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1491841300027-245de7a46f3f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+        
+        .nav-link:hover {
+            color: #fbbf24;
+        }
+        
+        .btn-hover:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+        
+        @media (max-width: 768px) {
+            .split-screen {
+                grid-template-columns: 1fr;
+            }
+            
+            .logo-text {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body class="font-sans">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg fixed w-full z-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center space-x-2">
+                    <i class="fas fa-leaf text-amber-500 text-2xl"></i>
+                    <span class="logo-text text-xl font-bold text-gray-800">VitalMindBody</span>
+                </div>
+                
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#" class="nav-link text-gray-600 hover:text-amber-500 transition">Home</a>
+                    <a href="#" class="nav-link text-gray-600 hover:text-amber-500 transition">Products</a>
+                    <a href="#" class="nav-link text-gray-600 hover:text-amber-500 transition">Science</a>
+                    <a href="#" class="nav-link text-gray-600 hover:text-amber-500 transition">About</a>
+                    <a href="#" class="nav-link text-gray-600 hover:text-amber-500 transition">Contact</a>
+                    <button class="bg-amber-500 text-white px-4 py-2 rounded-full hover:bg-amber-600 transition">
+                        <i class="fas fa-shopping-cart mr-2"></i>Shop Now
+                    </button>
+                </div>
+                
+                <div class="md:hidden">
+                    <button class="text-gray-600">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Split Screen Sections -->
+    <div class="split-screen pt-16">
+        <!-- Physiological Health Section -->
+        <div class="split-section physiological">
+            <div class="split-content">
+                <i class="fas fa-heartbeat text-5xl mb-6 text-amber-400"></i>
+                <h1 class="text-4xl font-bold mb-4">Body Wellness</h1>
+                <p class="text-xl mb-8">Premium supplements formulated to support your physical health, energy levels, and overall vitality.</p>
+                <div class="flex flex-col md:flex-row gap-4 justify-center">
+                    <button class="bg-amber-500 text-white px-6 py-3 rounded-full font-medium btn-hover transition">
+                        Explore Products
+                    </button>
+                    <button class="bg-white text-gray-800 px-6 py-3 rounded-full font-medium btn-hover transition">
+                        Learn More
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Psychological Health Section -->
+        <div class="split-section psychological">
+            <div class="split-content">
+                <i class="fas fa-brain text-5xl mb-6 text-amber-400"></i>
+                <h1 class="text-4xl font-bold mb-4">Mind Wellness</h1>
+                <p class="text-xl mb-8">Scientifically-backed nootropics and adaptogens to enhance focus, reduce stress, and promote mental clarity.</p>
+                <div class="flex flex-col md:flex-row gap-4 justify-center">
+                    <button class="bg-amber-500 text-white px-6 py-3 rounded-full font-medium btn-hover transition">
+                        Explore Products
+                    </button>
+                    <button class="bg-white text-gray-800 px-6 py-3 rounded-full font-medium btn-hover transition">
+                        Learn More
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Featured Products Banner -->
+    <div class="bg-gray-100 py-12 px-4">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-3xl font-bold text-center mb-8 text-gray-800">Our Holistic Approach</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-lg shadow-md text-center">
+                    <div class="bg-amber-100 w-16 h-16 mx-auto rounded-full flex items-center justify-center mb-4">
+                        <i class="fas fa-flask text-amber-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Scientifically Formulated</h3>
+                    <p class="text-gray-600">Each product is developed with clinical research and optimal bioavailability in mind.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md text-center">
+                    <div class="bg-amber-100 w-16 h-16 mx-auto rounded-full flex items-center justify-center mb-4">
+                        <i class="fas fa-seedling text-amber-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Premium Ingredients</h3>
+                    <p class="text-gray-600">We source only the highest quality, ethically harvested ingredients from trusted suppliers.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md text-center">
+                    <div class="bg-amber-100 w-16 h-16 mx-auto rounded-full flex items-center justify-center mb-4">
+                        <i class="fas fa-hand-holding-heart text-amber-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Mind-Body Synergy</h3>
+                    <p class="text-gray-600">Our unique formulations address both physical and mental wellness for complete health.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Newsletter -->
+    <div class="bg-amber-50 py-12 px-4">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-3xl font-bold mb-4 text-gray-800">Join Our Wellness Community</h2>
+            <p class="text-lg text-gray-600 mb-6">Subscribe to receive health tips, exclusive offers, and 10% off your first order.</p>
+            <div class="flex flex-col md:flex-row gap-2 max-w-md mx-auto">
+                <input type="email" placeholder="Your email address" class="flex-grow px-4 py-3 rounded-full border border-gray-300 focus:outline-none focus:ring-2 focus:ring-amber-500">
+                <button class="bg-amber-600 text-white px-6 py-3 rounded-full font-medium hover:bg-amber-700 transition">
+                    Subscribe
+                </button>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12 px-4">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-8">
+            <div>
+                <div class="flex items-center space-x-2 mb-4">
+                    <i class="fas fa-leaf text-amber-500 text-2xl"></i>
+                    <span class="text-xl font-bold">VitalMindBody</span>
+                </div>
+                <p class="text-gray-400">Holistic supplements for complete mind and body wellness.</p>
+                <div class="flex space-x-4 mt-4">
+                    <a href="#" class="text-gray-400 hover:text-amber-500 transition"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="text-gray-400 hover:text-amber-500 transition"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="text-gray-400 hover:text-amber-500 transition"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="text-gray-400 hover:text-amber-500 transition"><i class="fab fa-pinterest"></i></a>
+                </div>
+            </div>
+            
+            <div>
+                <h3 class="text-lg font-semibold mb-4">Shop</h3>
+                <ul class="space-y-2">
+                    <li><a href="#" class="text-gray-400 hover:text-amber-500 transition">Physiological Health</a></li>
+                    <li><a href="#" class="text-gray-400 hover:text-amber-500 transition">Psychological Health</a></li>
+                    <li><a href="#" class="text-gray-400 hover:text-amber-500 transition">Best Sellers</a></li>
+                    <li><a href="#" class="text-gray-400 hover:text-amber-500 transition">New Arrivals</a></li>
+                    <li><a href="#" class="text-gray-400 hover:text-amber-500 transition">Bundles</a></li>
+                </ul>
+            </div>
+            
+            <div>
+                <h3 class="text-lg font-semibold mb-4">Company</h3>
+                <ul class="space-y-2">
+                    <li><a href="#" class="text-gray-400 hover:text-amber-500 transition">About Us</a></li>
+                    <li><a href="#" class="text-gray-400 hover:text-amber-500 transition">Our Mission</a></li>
+                    <li><a href="#" class="text-gray-400 hover:text-amber-500 transition">Science & Research</a></li>
+                    <li><a href="#" class="text-gray-400 hover:text-amber-500 transition">Reviews</a></li>
+                    <li><a href="#" class="text-gray-400 hover:text-amber-500 transition">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div>
+                <h3 class="text-lg font-semibold mb-4">Support</h3>
+                <ul class="space-y-2">
+                    <li><a href="#" class="text-gray-400 hover:text-amber-500 transition">FAQ</a></li>
+                    <li><a href="#" class="text-gray-400 hover:text-amber-500 transition">Shipping</a></li>
+                    <li><a href="#" class="text-gray-400 hover:text-amber-500 transition">Returns</a></li>
+                    <li><a href="#" class="text-gray-400 hover:text-amber-500 transition">Privacy Policy</a></li>
+                    <li><a href="#" class="text-gray-400 hover:text-amber-500 transition">Terms of Service</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+            <p>&copy; 2023 VitalMindBody. All rights reserved.</p>
+        </div>
+    </footer>
+    
+    <script>
+        // Simple hover effect for buttons
+        document.querySelectorAll('.btn-hover').forEach(button => {
+            button.addEventListener('mouseenter', function() {
+                this.style.transition = 'all 0.3s ease';
+            });
+            
+            button.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0)';
+                this.style.boxShadow = 'none';
+            });
+        });
+        
+        // Mobile menu toggle would go here
+        // This is just a placeholder for the functionality
+        document.querySelector('.md\\:hidden button').addEventListener('click', function() {
+            alert('Mobile menu would open here in a full implementation');
+        });
+    </script>
+</body>
+</html>
